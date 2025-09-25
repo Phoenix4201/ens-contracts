@@ -79,7 +79,7 @@ contract DNSSECImpl is DNSSEC, Owned {
     function verifyRRSet(
         RRSetWithSignature[] memory input
     )
-        external
+        public
         view
         virtual
         override
