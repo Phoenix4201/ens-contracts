@@ -598,7 +598,7 @@ describe('DNSSEC', () => {
         ...baseKeys.sig,
         data: {
           ...baseKeys.sig.data,
-          expiration: Date.now() / 1000 - 2,
+          expiration: Math.floor(Date.now() / 1000) - 2,
         },
       },
     }
